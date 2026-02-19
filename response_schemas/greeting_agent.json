@@ -1,0 +1,15 @@
+{
+  "agent_name": "Greeting Agent",
+  "agent_id": "6996f883aa4558043c21d630",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "greeting": "string - The personalized greeting message",
+    "tone": "string - The tone of the greeting"
+  },
+  "sample_response": {
+    "greeting": "Good morning, Sarah! May your day be as bright as your smile and as wonderful as your spirit!",
+    "tone": "warm"
+  }
+}
